@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ydata-profiling-maintenance
-description: Maintain SigmaOS-ydata-profiling (system): ydata-profiling automated dataset profiling for SigmaOS
+description: "Maintain SigmaOS-ydata-profiling (system): ydata-profiling automated dataset profiling for SigmaOS"
 ---
 
 # SigmaOS-ydata-profiling Maintenance & Parity Skill
