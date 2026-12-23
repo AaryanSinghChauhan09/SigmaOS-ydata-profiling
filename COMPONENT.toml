@@ -3,6 +3,7 @@ name = "SigmaOS-ydata-profiling"
 version = "0.1.0"
 category = "eda"
 description = "ydata-profiling automated dataset profiling for SigmaOS"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
